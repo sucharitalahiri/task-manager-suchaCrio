@@ -1,0 +1,18 @@
+0 verbose cli D:\node.exe D:\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.18.0
+3 silly config load:file:D:\node_modules\npm\npmrc
+4 silly config load:file:D:\c backup\crio\taskManager\backend\.npmrc
+5 silly config load:file:C:\Users\HP\.npmrc
+6 silly config load:file:D:\c backup\crio\taskManager\backend\%APPDATA%\npm\etc\npmrc
+7 verbose title npm start
+8 verbose argv "start"
+9 verbose logfile logs-max:10 dir:D:\c backup\crio\taskManager\backend\%APPDATA%\npm-cache\_logs\2026-01-30T15_16_01_885Z-
+10 verbose logfile D:\c backup\crio\taskManager\backend\%APPDATA%\npm-cache\_logs\2026-01-30T15_16_01_885Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd D:\c backup\crio\taskManager\backend
+13 verbose os Windows_NT 10.0.26100
+14 verbose node v22.18.0
+15 verbose npm  v10.9.3
+16 verbose exit 1
+17 verbose code 1
